@@ -18,7 +18,13 @@ This project is a responsive landing page created for a midterm exam assignment.
 - **Hero Section** - Main landing area with headline, description, and call-to-action button
 - **Geometric Visual Elements** - Decorative triangular shapes in the design
 - **Clean & Modern UI** - Professional appearance with minimalist aesthetics
+## Preview
 
+### Desktop View
+![Desktop](img/desktop.png)
+
+### Mobile View
+![Mobile](img/mobile.png)
 ---
 
 ## Project Structure
@@ -79,3 +85,4 @@ wireframe-interpretation/
 ## License
 
 This project is for educational purposes as part of a midterm exam assignment.
+![Demo](img/demo.gif)
